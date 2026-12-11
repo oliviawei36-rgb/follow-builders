@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:18:04.434Z",
+  "generatedAt": "2026-12-11T00:14:46.531Z",
   "sources": [
     {
       "name": "Andrej Karpathy",
@@ -8,7 +8,7 @@
       "status": "error",
       "count": 0,
       "reason": "Timeline request failed: HTTP 402",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Swyx",
@@ -17,7 +17,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Josh Woodward",
@@ -26,7 +26,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Boris Cherny",
@@ -35,7 +35,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Thibault Sottiaux",
@@ -44,7 +44,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Peter Yang",
@@ -53,7 +53,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Nan Yu",
@@ -62,7 +62,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Madhu Guru",
@@ -71,7 +71,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Amanda Askell",
@@ -80,7 +80,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Cat Wu",
@@ -89,7 +89,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Thariq",
@@ -98,7 +98,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Google Labs",
@@ -107,7 +107,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Amjad Masad",
@@ -116,7 +116,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Guillermo Rauch",
@@ -125,7 +125,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Alex Albert",
@@ -134,7 +134,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Aaron Levie",
@@ -143,7 +143,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Ryo Lu",
@@ -152,7 +152,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Garry Tan",
@@ -161,7 +161,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Matt Turck",
@@ -170,7 +170,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Zara Zhang",
@@ -179,7 +179,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Nikunj Kothari",
@@ -188,7 +188,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Peter Steinberger",
@@ -197,7 +197,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Dan Shipper",
@@ -206,7 +206,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Aditya Agarwal",
@@ -215,7 +215,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Sam Altman",
@@ -224,7 +224,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Claude",
@@ -233,7 +233,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Harvey",
@@ -242,7 +242,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Winston Weinberg",
@@ -251,7 +251,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Gabe Pereyra",
@@ -260,7 +260,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Niko Grupen",
@@ -269,7 +269,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Julio Pereyra",
@@ -278,7 +278,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Spencer Poff",
@@ -287,7 +287,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Vasudha Rengarajan",
@@ -296,7 +296,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "Calvin Qi",
@@ -305,7 +305,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     },
     {
       "name": "TypeSafe AI",
@@ -314,7 +314,7 @@
       "status": "error",
       "count": 0,
       "reason": "Not completed: user lookup or earlier account request failed",
-      "checkedAt": "2026-12-10T11:18:04.218Z"
+      "checkedAt": "2026-12-11T00:14:46.341Z"
     }
   ]
 }
