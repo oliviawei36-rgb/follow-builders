@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:19:06.172Z",
+  "generatedAt": "2026-12-25T03:10:30.222Z",
   "lookbackHours": 72,
   "blogs": [],
   "sourceHealth": [
@@ -9,7 +9,7 @@
       "status": "error",
       "count": 0,
       "reason": "Blog: Article index could not be parsed for Anthropic Engineering",
-      "checkedAt": "2026-12-24T03:19:06.172Z"
+      "checkedAt": "2026-12-25T03:10:30.222Z"
     },
     {
       "name": "Claude Blog",
@@ -17,7 +17,7 @@
       "status": "error",
       "count": 0,
       "reason": "Blog: Article index could not be parsed for Claude Blog",
-      "checkedAt": "2026-12-24T03:19:06.172Z"
+      "checkedAt": "2026-12-25T03:10:30.222Z"
     }
   ],
   "stats": {
