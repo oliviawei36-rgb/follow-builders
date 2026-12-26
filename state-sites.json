@@ -2,27 +2,27 @@
   "__coverage": {
     "中国大模型｜Z.ai 官方模型发布": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.334Z",
+      "checkedAt": "2026-12-26T03:04:28.999Z",
       "lookbackDays": 14
     },
     "TypeSafe AI 官方博客": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.333Z",
+      "checkedAt": "2026-12-26T03:04:28.998Z",
       "lookbackDays": 14
     },
     "Spellbook Blog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.633Z",
+      "checkedAt": "2026-12-26T03:04:29.286Z",
       "lookbackDays": 14
     },
     "Legora Blog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.338Z",
+      "checkedAt": "2026-12-26T03:04:29.002Z",
       "lookbackDays": 14
     },
     "美国法律实务｜LawSites / LawNext": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:31.557Z",
+      "checkedAt": "2026-12-26T03:04:30.355Z",
       "lookbackDays": 14
     },
     "中国大模型｜智谱 AutoClaw 英文": {
@@ -32,42 +32,42 @@
     },
     "美国法律实务｜Artificial Lawyer": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:31.734Z",
+      "checkedAt": "2026-12-26T03:04:30.415Z",
       "lookbackDays": 14
     },
     "美国企业法务｜CLOC": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.408Z",
+      "checkedAt": "2026-12-26T03:04:31.063Z",
       "lookbackDays": 14
     },
     "OpenAI ChatGPT and Codex Changelog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.633Z",
+      "checkedAt": "2026-12-26T03:04:31.284Z",
       "lookbackDays": 14
     },
     "美国企业法务｜ACC": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.490Z",
+      "checkedAt": "2026-12-26T03:04:31.216Z",
       "lookbackDays": 14
     },
     "OpenAI Codex Releases": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.649Z",
+      "checkedAt": "2026-12-26T03:04:31.338Z",
       "lookbackDays": 14
     },
     "Claude Code Changelog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.901Z",
+      "checkedAt": "2026-12-26T03:04:31.460Z",
       "lookbackDays": 14
     },
     "Claude Code Releases": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:33.106Z",
+      "checkedAt": "2026-12-26T03:04:31.721Z",
       "lookbackDays": 14
     },
     "Claude Code Desktop Changelog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:33.116Z",
+      "checkedAt": "2026-12-26T03:04:31.742Z",
       "lookbackDays": 14
     },
     "中国大模型｜智谱 AutoClaw": {
@@ -77,12 +77,12 @@
     },
     "中国大模型｜DeepSeek 官方动态": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:34.162Z",
+      "checkedAt": "2026-12-26T03:04:32.408Z",
       "lookbackDays": 14
     },
     "Claude Code What's New": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:32.668Z",
+      "checkedAt": "2026-12-26T03:04:31.370Z",
       "lookbackDays": 14
     },
     "LexisNexis Insights": {
@@ -92,37 +92,37 @@
     },
     "Harvey Blog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.337Z",
+      "checkedAt": "2026-12-26T03:04:29.001Z",
       "lookbackDays": 14
     },
     "中国大模型｜火山方舟与豆包": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:34.675Z",
+      "checkedAt": "2026-12-26T03:04:32.666Z",
       "lookbackDays": 14
     },
     "Anthropic Newsroom": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:33.123Z",
+      "checkedAt": "2026-12-26T03:04:31.783Z",
       "lookbackDays": 14
     },
     "Thomson Reuters CoCounsel": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.339Z",
+      "checkedAt": "2026-12-26T03:04:29.002Z",
       "lookbackDays": 14
     },
     "中国大模型｜腾讯混元": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:34.188Z",
+      "checkedAt": "2026-12-26T03:04:32.485Z",
       "lookbackDays": 14
     },
     "中国大模型｜Kimi 官方资讯": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:33.426Z",
+      "checkedAt": "2026-12-26T03:04:32.090Z",
       "lookbackDays": 14
     },
     "LegalOn Blog": {
       "initialComplete": true,
-      "checkedAt": "2026-12-25T03:10:30.886Z",
+      "checkedAt": "2026-12-26T03:04:29.586Z",
       "lookbackDays": 14
     }
   },
@@ -132,5 +132,5 @@
   "Claude Code Changelog": "06fb7ce6bcb0cfc6320ce41e8213ca461d89c156a42c0b11bcc45a28be9d86e8",
   "Claude Code Desktop Changelog": "cd5ec7a1a0bdf9c0dd7e259d48b728e7c373355655a7ee254b4bc91cf4eae352",
   "中国大模型｜火山方舟与豆包": "2b7b2b13919a33e86e1c327750ebbccf01c16a8137a63fa8dd6e8066980a1721",
-  "中国大模型｜腾讯混元": "741698c053791b73540fab0994bf37de1e70bb37e0793b1b06b67a78dc12ba05"
+  "中国大模型｜腾讯混元": "f24208fb917c315f1bb8fd472a3b3ff62993f7df256354988eea16b314c36f73"
 }
